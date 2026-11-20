@@ -1,0 +1,20 @@
+# Packages used by the notebooks (Python 3.12). Exact versions: requirements-lock.txt
+numpy
+pandas
+scipy
+scikit-learn
+imbalanced-learn
+xgboost
+optuna
+tensorflow[and-cuda]
+keras
+shap
+umap-learn
+matplotlib
+seaborn
+joblib
+jupyterlab
+# MOGONET comparison (notebooks/3_additional_experiments, section 5)
+torch
+# XGBoost notebooks on a CUDA GPU (CUDA 12)
+cupy-cuda12x

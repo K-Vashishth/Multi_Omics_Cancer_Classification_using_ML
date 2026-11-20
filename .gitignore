@@ -1,0 +1,18 @@
+# data, models and results live in the archive (Zenodo), not in git
+archive/
+external_downloads/
+outputs/
+# files written by the notebooks
+notebooks/**/*.png
+notebooks/**/*.txt
+notebooks/**/*.csv
+notebooks/**/*.json
+notebooks/**/*.joblib
+notebooks/**/*.keras
+notebooks/**/*.npz
+notebooks/omics_harmonize.py
+notebooks/geo_harmonize.py
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+venv/
