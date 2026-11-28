@@ -1,4 +1,4 @@
-# data, models and results live in the archive (Zenodo), not in git
+# local data, models and outputs (not in git)
 archive/
 external_downloads/
 outputs/
